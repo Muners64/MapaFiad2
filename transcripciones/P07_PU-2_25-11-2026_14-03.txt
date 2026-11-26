@@ -1,0 +1,140 @@
+[00:05] Vamos a comenzar con una grabación.
+[00:07] ¿Vas a requir un celular?
+[00:09] Esta grabación es pronta.
+[00:10] Entonces, gracias por venir.
+[00:13] Mi nombre es Fernando Solis y vamos a tomar algunas notas.
+[00:16] Estamos evaluando lo que hace en Mapa FIAD,
+[00:18] una aplicación para orientarse en la Facultad de Ingeniería de Teclatura y Desenio.
+[00:21] Valamos a la ubicación y no a usted.
+[00:24] Si hago la cosa de trabajo, es culpa el app y eso no se ayuda.
+[00:26] Puede parar o retirarse cuando guste.
+[00:28] Entonces, pues ya relleno los dos simularios.
+[00:32] vamos a iniciar con la primera tarea, que es, puedes activar la ubicación, como se ve ahí.
+[00:38] Entonces, lo que va a hacer usted al iniciar la tarea, y a usarla, es hacer el tincalout
+[00:45] para nosotros llevarnos a saber qué es lo que está pasando.
+[00:49] Ok.
+[00:50] Entonces, activar la ubicación, pues ya se abrió el mapa, aporté a tener el celular,
+[00:54] acaba de llegar al campus a trabajar y quieres saber en qué parte está ahora, cómo lo haría.
+[00:59] OK, comúnmente, como aquí lo ya lo veo, las mapas o las aplicaciones de mapas te piden por default la ubicación.
+[01:07] Entonces es una gran ayuda si por ejemplo si alguien una persona en la tercera edad no puede ubicar, no activa la ubicación, pues esto le facilizaría ¿no?
+[01:15] Entonces pues aquí le daría permitir y ya me abrió el mapa tal cual ya puedo activarlo, ya me detecta que estoy en el E-33, en el edificio E-33.
+[01:27] al final de la tarea tenemos que hacer un cuestionero que es el sec para saber del 1 al 7 que tan difícil o que tan fácil le pareció
+[01:35] entonces nos parece que es del 1 al 7 que tan difícil o que tan fácil fue la tarea
+[01:40] el 1 es el mínimo y el 7 es el máximo
+[01:43] ah, 1, bueno en este caso la ubicación es 1
+[01:46] el 1 es muy difícil y el 7 es muy fácil
+[01:51] ah, entonces el 7, el 7
+[01:53] Ok, entonces ahora vamos a iniciar con la tercera número dos, que es configurar los iconos del mapa.
+[01:58] Llega en un carro y el mapa le parece muy cargado de íconos.
+[02:02] Usa la configuración del mapa para dejar visibles solamente los estacionamientos, baños y cafeterías.
+[02:07] Ok, entonces configuración comúnmente es el en grande, tengo que dejar nomas estacionamientos.
+[02:15] Baños y cafeterías.
+[02:17] Baños y cafeterías.
+[02:19] Bueno aquí yo creo que sería fácil de aceptar o algo porque ya no sabía que hacer aquí,
+[02:32] pero ya me di cuenta que tengo que cerrar la interacción, ok.
+[02:36] Muy bien.
+[02:39] También te voy a traer del 1 al 7, que es tan difícil, lo que es tan fácil,
+[02:44] ¿le parece la tarea?
+[02:45] Este, un 6.
+[02:48] Ahora lo que va a hacer la tarea número 3, que es trazar una ruta o un edificio,
+[02:54] está en el punto de inicio y tiene una punta en el edificio e45 y no sabe cómo llegar
+[03:00] use la aplicación para saber cómo llegar
+[03:02] ok tengo que hacer un punto
+[03:05] tengo que ir al de 45 ¿verdad?
+[03:11] si
+[03:12] ok
+[03:25] bueno a mí me costó
+[03:27] ¿por qué? porque no había visto de esta parte de adonde quiere decir
+[03:31] yo lo estaba buscando o yo intenté con el puntero
+[03:34] seleccionar el puntero y ponerle en el 45
+[03:37] pero no. Entonces ahí, al menos en esta actividad, si me costó a mí hacer esa interacción,
+[03:44] ahí yo le pondría un 3, 4 por esa interacción, porque yo esperaba que el puntero como el
+[03:54] maps que tú puedes poner una parada, entonces yo esperaba, yo entendí que ese puntero era para
+[04:00] de superar. De los botones de al lado.
+[04:04] Entonces, quería un 3. Ahora vamos a quitar la ruta y cambiar de destino.
+[04:10] Cambiaron las cedas de la punta, ya no se me edifició el 45, ahora es en el edificio E1.
+[04:16] Quita la ruta y busque el edificio E1. Ya con la interacción de anterior,
+[04:26] pues ya esta fue más fácil, porque ya entendía que tengo que ponerle a
+[04:30] donde voy y ya solito se actualice el mapa para hacer esa interacción del cambio de ubicación
+[04:36] ok esa tarea del 1 al 7 este un 7 un 7 vamos a ver con la tarea número 5 que se encuentra
+[04:44] el cubículo de un colero, debe entregar un documento al doctor Héctor Zatarayn encuentre
+[04:49] en qué edificio y en qué oficina está su cubículo este ya me aparece pero en
+[05:05] los resultados me aparecen dos resultados, uno que es el profesor tal cual y el cubitplo.
+[05:12] Yo creo ahí que está duplicada la información a lo mejor no más con que aparezca una,
+[05:18] pero que sí aparezca la oficina, como aquí ya les aparece en oficina 14 ya que les puede
+[05:21] aparecer oficina 14, entonces a lo mejor no más que se deje un solo resultado.
+[05:27] Ok, he decidido, ¿podría ir al cubículo?
+[05:31] Ok
+[05:32] Ahora, ¿qué es esa tarea de que del 1 al 7, que es tan fácil que le da el cubículo?
+[05:38] Este, un 7
+[05:39] Un 7
+[05:41] Entonces, vamos a verificar si el colega está en clase
+[05:43] Antes de ir al cubículo, quieres saber si el doctor Héctor Sotarán está en clase en este momento
+[05:47] Para no ir en vano, revícenlo en la aplicación
+[05:50] Ok, entonces tengo que ver
+[05:53] Dejámeme ver si se puede así
+[05:56] Ok, ya, ya pude ver, ahorita va a entrar a clases, entonces no lo podría ver, esa actividad
+[06:15] sí me costó, porque no sabía que podía darle clic aquí para que me voy a variar
+[06:20] su horario, me mejor hacía un 4.
+[06:23] Vamos a ver cómo estaría número 7, que es identificar el piso y la ocupación de
+[06:29] un salón, deberá poner una clase en el salón 209, Teledificio E1, dígame en qué
+[06:35] piso se encuentra y se está libre en este momento. Ahorita no está disponible, en el horario
+[06:46] que se está haciendo la sesión aparece que hay álgebra superior y después entra en la cálculo
+[06:52] de diferencia. Entonces ahorita no está disponible esa obra. También de los 7 que es tan difícil
+[06:58] que tan fácil resulta. Un 7. Ahora vamos a encontrar en donde comer. Tiene un hueco entre
+[07:06] reuniones y quiere tomar algo a comer dentro del campus, puse la aplicación para encontrarla.
+[07:10] Entonces buscaría una cafetería. Bueno yo buscaría una cafetería pero como también tienen aquí la
+[07:25] configuración pues a lo mejor sería más fácil agregar la configuración en lugar de buscarla.
+[07:30] Ok. Ok. Entonces de la 1 al 7 que es tan fácil y difícil de aparecer. Este 1, un 6.
+[07:40] Vamos a ver con la última tarea que es encontrar un baño cercano. Esta ahorita sale de una
+[07:48] reunión del edificio E45 y necesita ir a un baño. Encuentro un baño cercano de cerca del edificio E45.
+[07:56] Ok, bueno aquí me detecta el mapa, bueno me detecta el ubicaciente y me pone de
+[08:07] 33. Sí. Entonces, a ver, a ver cómo hago eso, del 45 a los baños. Ok, me supongo ahí que debe
+[08:29] de ser por la por la ubicación, verdad, porque si yo pongo un puntero al 45, le doy cómo llegar
+[08:35] me detecta desde el edificio que yo estoy, pero si yo me supongo que estoy en el 45 y selecciono
+[08:40] los baños, debería de permitir hacer esa interacción, porque sí, independientemente de
+[08:44] donde ponga la ubicación, me detecta desde este punto.
+[08:48] ¿También este de 1 al 7, qué tan difícil le pareció?
+[08:53] Ahí fue algo confuso, en esa parte, la mejor si hay un 3.
+[09:00] ¿Pero eso más que la ponen en la redacción de la tarrea?
+[09:03] Sí, en la redacción de la tarrea.
+[09:05] ¿Y si fuera en el E33, en un baño cercano?
+[09:08] Si fuera en el E33, pues ahí sí me permite ubicarlo.
+[09:13] Entonces, pues les puedo hacer las tareas, ahora va a responder el cuestionador que le ha mandado el último.
+[09:20] Ok, ahí a lo mejor en esa tarea, a lo mejor pueden poner de acuerdo, de tu ubicación, el escoger un baño cercano,
+[09:30] porque pues si detecta de donde estás.
+[09:33] La verdad a mí me ha servido mucho ese cuando yo me reincorporí aquí a la fiesta, el se me ha suepasado.
+[09:52] Sí.
+[09:53] porque me decían, veale 45 ¿cuál es el 45? o veale uno ¿cuál es el 1?
+[10:01] entonces ya te hay que preguntar ¿cuál es el 1? me dicen ¿cuál es el 1?
+[10:04] entonces sí, sería de gran, gracias ayuda
+[10:14] ¿te ha dicho esto a pensar como para nuevos alumnos o para los profesores estos chicos?
+[10:19] también avanzados porque también dicen que está bien
+[10:23] sí, está muy bien, muy bien
+[10:25] No, señoras, sí, ya te permitía moverte, tú ya no depender de ir a pregunta.
+[10:29] ¿Dónde está el profesor?
+[10:31] Sí, aquí lo escucho.
+[10:55] Ahora, hacer un último entrevista corte, ¿qué es hablar?
+[10:57] ¿Qué fue lo más fácil de hacer con la aplicación?
+[11:01] Activa la aplicación y que me detecte exactamente dónde estoy.
+[11:05] Sí, un botón.
+[11:06] Un botón, sí.
+[11:07] ¿Qué fue lo más difícil o lo que más desconfundió?
+[11:10] Lo que más desconfundió fue esa parte, ¿no?
+[11:13] Que está sentada el edificio y quiere ir a tal lado, ¿cómo le haces?
+[11:16] porque no permite mover el puntero de la geolocalización.
+[11:20] ¿Qué fue lo que más le gustó de Nueva Profe?
+[11:23] Lo que más me gustó es que realmente si visualizan los caminos tal cual como están,
+[11:28] si proyectan como realmente es el cambio de un punto a otro para poderte mover dentro de la facultad.
+[11:35] ¿Y qué fue lo que menos le gustó?
+[11:38] Lo que menos me gustó a lo mejor no tanto del diseño,
+[11:43] el diseño, pero por ejemplo esta y yo no lo había visto, entonces a lo mejor resaltar
+[11:47] un poquito más o hacerlo más llamativa, porque como al momento uno está acostumbrado
+[11:51] a posicionar los puntos en el mapa, posicionarlo y ya solito se actualiza.
+[11:57] ¿Algo que cambiaría?
+[11:59] Algo que cambiaría, no, realmente nada más esta interacción, el buscador.
+[12:05] ¿Algo más que quisieras comentarnos?
+[12:08] Este pues muy buen proyecto, muy buen proyecto, le digo al menos a mí es muy bueno dicho de mucha utilidad el semestre pasado
+[12:14] para ubicar a los profesores, ¿no? de ver el cubículo de tal profesor ayer lo buscaba, le dejaba mucho para donde me voy, ¿no?
+[12:20] Este igual para los alumnos de nuevo ingreso que no saben dónde están los cubículos o eso pues también le serviría mucho esta información a ellos.
+[12:28] Ok, pues mucho gracias.

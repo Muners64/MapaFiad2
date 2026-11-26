@@ -1,0 +1,81 @@
+Citas positivas:
+
+Citas negativas, cambios o agregados:
+
+P1: No comento nada negativo.
+
+P2:" No veo tal una ruta accesible" 
+(No indica que cambio hay respecto a una ruta normal,
+muestra etiquetas, pero no muestra el segmento de rampa o punto de ascenso a la banqueta.)
+
+P2: Agregar: Rutas alternas por eventos y tambien en trafico no solo en campus.
+
+P3: "No me pareció super intuitivo encontrar el boton de horario"
+"Hacer más llamativo el icono"
+(No identificó a primera vista que la card es presionable)
+
+P4: Respondiendo a lo que menos me gusto: "Me confundido un poco encontrar salones u oficinas".
+
+P5: "Si lo vi fácil (despues de realizarlo), solo no lo vi al inicio, estaba distraido, estaba muy fácil donde era". 
+(Aun así puntuo la calificacion maxima del SEQ)
+(Se repite lo que dijo otro usuario del boton de horario hacerlo mas llamativo)
+
+P5: No comentarios negativos ni, repite que fue su error no ver lo del cubiculo.
+P5: Respondiendo a cambios o agregados: "Poder iniciar sesión con mi cuenta y ver mi horario".
+
+P6: "Creí que el boton iba a ser el tercero"
+(En T2, creyó que el boton de capas del mapa seria configuración).
+
+P6: (En la T5 el usuario creyó que tambien debia trazar ruta al cubiculo y se le dificulto encontrar como)
+(esto puede indicar que probablemente convenga mantener el boton "cómo llegas" siempre a la vista).
+
+P6: (En T6 no vió la etiquetas que indica que el profesor esta en clase).
+(Vio la hora actual y comparo con le horario).
+
+P6: (En T9, el usuario intento como alternativa despues de concluir la tarea buscar un baño en el buscador)
+"Esto no me sirve para encontrar un baño porque no me dice que tan cerca estan de mi"
+(Una label de distancia es suficiente y ordenar por distancia los resultados).
+
+P6: "Cuando veo este icono pienso que es la configuración de la aplicación y no del mapa en si".
+(Reotmando la que pesno que el icono de engranaje no era para ocultar los iconos)
+
+P7: "Yo creo que seria un util aqui que diga ""aceptar"" porque ya no sabia que hacer aqui"
+(En T2, tardo algunos segundos en ver como cerrar el modal de configuración)
+(Talvez conservar la x y tambien agregar aceptar, aunque es redundante permite al usuario adaptarse al que quiera)
+
+P7: "No habia visto esta parte de a donde quieres ir"
+(No vio el panel del buscador).
+(Intentó clickar para generar una ruta pero aunque la aplicacion tiene la funcion de seleccionar edificio)
+(si no atinas bien no se marca una ubicación arbitraria para crear rutas, eso es lo que queria hacer el usuario)
+(inlcuso probablemente toco el boton de ubicación y capas para ver si le permitia trazar ruta arbitraria)
+
+P7: "Al buscar el profesor me aparecen dos resultados, el profesor y el cubiculo"
+(Quitar una de estos es suficiente para arreglar esto, quitar profesor seria lo adecuado).
+
+P7: "No sabia que podia darle click aqui para ver su horario"
+(Se repite la baja vilibilidad del boton de horario).
+
+P7: (La redacción de la tarea 9 confundido al usuario ya que dice "Ecnuentra un baño cercano cerca al)
+(E45" intento otra vez trazar ruta arbitraria a partir de ahi (el usuario no estaba ahi) pero no se puede en la aplicacion).
+
+P7: (No hay cita exacta pero cualquier confusion se hubiera arreglado con pines y rutas arbitrarias).
+
+P8: (Se identificó un problema, el pin al ubicarte no dice "estas aqui" hasta que lo clickas, deberia decirlo al prenderse para que el usuario se peudea lozalizar más faiclmente).
+
+P8: (Al buscar el profesor vio los datos duplicados, pero los ignoro y se centro unicamente en el primer resultado).
+P8: Respondiendo a algo que cambiaria: "Dar click al horario y que me muestre la ubicación".
+(Si estas en el mismo edificio es un poco redundante pero util para centrar nuevamente el edificio y salon).
+(Si estas en cubiculo es muy util para saber en que salon dara clase rapidamente y visualmente).
+
+P9: (No habló mucho, no propuso cambios, lo mas complejo para ella fue buscar el cubiculo).
+
+P10: "Cuando le pique al E1, memando al baño, en vez de al E1 pero no me molestó". 
+(Hitboxes de los iconos, por ahora no lo vemos como algo negativo asi que no hay cambios sugeridos).
+
+P11: "Me sale que estoy fuera del edificio"
+(El GPS ya esta en enableHighAccuracy: true, talvez revisar etrategias para mejorar un poco mas la precisión al ser lugares algo detallados).
+(El usuario no le dio mucha importancia a ese pequeño margen, seguramente porque entiende porque pasa).
+
+P11: "Ver disponibilidad fue lo más difícil"
+(No vió las etiquetas).
+(Varios usuarios no la vieron, talvez hacerla mas visible o si uno esta ocupado remarcar dicha clase en el horario, no solo la etiqueta).

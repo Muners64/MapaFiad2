@@ -1,0 +1,144 @@
+[00:00] ¿Cuál es el campo?
+[00:02] ¿Cuál es el campo?
+[00:04] ¿Cuál es el campo?
+[00:06] ¿Cuál es el campo?
+[00:08] ¿Cuál es el campo?
+[00:10] ¿Cuál es el campo?
+[00:12] ¿Cuál es el campo?
+[00:14] ¿Cuál es el campo?
+[00:16] ¿Cuál es el campo?
+[00:19] ¿Cuál es el campo?
+[00:21] ¿Cuál es el campo?
+[00:23] ¿Cuál es el campo?
+[00:25] ¿Cuál es el campo?
+[00:27] Bueno, del 1 al 7, siendo 7 muy difícil, no, siendo 1 muy difícil y 7 muy fácil,
+[00:34] ¿qué tan fácil o qué tan difícil te parece?
+[00:39] Ubicarte en el mapa.
+[00:40] ¿Cuál es el fácil?
+[00:42] El fácil es 7 y el 1 es muy difícil.
+[00:45] ¿Fue 7?
+[00:46] Un 7.
+[00:47] Sí.
+[00:48] Ok.
+[00:49] Ahora vamos a configurar los iconos del mapa.
+[00:51] Si quieres, pues lo puedes hacer así.
+[00:54] El mapa se ve muy cargado como TDI con nosotros, ok?
+[00:57] entonces fue lo que vas a hacer es usar la configuración del mapa para quitar los
+[01:03] iconos para quitar los iconos y solamente dejar visible los iconos de
+[01:06] baños y cafeterías como lo harías
+[01:11] baños y qué y cafeterías
+[01:17] Yo pensé que era algo difícil, que al final ya era el último a los anaglos y se como que llamaba el código y eso si no sabía nada, pero ya como no, así ciertos, como tú piensas que es, o cuando se, si, si.
+[01:31] Entonces también este del 1 al 7, que es tan difícil y que tan fácil de parecimiento.
+[01:36] Un 7.
+[01:37] Un 7, fácil.
+[01:38] Ok, entonces vamos ahora a trasar una ruta a un edificio, puedes hacerla ahorita en el punto de inicio y quieres ir a, tienes clases en edificio,
+[01:46] ¿Tienes un edificio de 34?
+[01:48] No
+[01:49] Entonces te quieres ubicar, ¿cómo lo harías para llegar a ese edificio?
+[01:53] No sé si te vas a tocar o no
+[01:54] Te vas a tocar
+[01:56] ¿Te sacaste?
+[01:57] Ajá
+[02:03] Entonces también, como detrás de la ruta a un edificio, del 1 al 7, ¿qué tan difícil o qué tan fácil te pareció?
+[02:09] 7
+[02:10] 7
+[02:12] ahora vamos a quitar y cambiar de destino
+[02:14] vamos a quitar la roteca de destino
+[02:16] cambia los planes ya no va a salir de control
+[02:18] ahora quiere decir al edificio E1
+[02:20] como lo harías
+[02:28] entonces también del 1 al 7
+[02:30] que tan fácil es que tiene
+[02:32] ahora vamos a encontrar
+[02:34] y cubriculo algún profesor
+[02:36] estas irasesorias con el profesor
+[02:38] Por Héctor Sotaray, encuentre en qué piso y en qué oficina está su cubículo, como lo harías.
+[02:59] Es importante, es importante.
+[03:01] Es Héctor Sattaray, y ahora ve Cota Máscima, y ahora ve Cota Máscima, y ahora ve Cota Máscima, y ahora ve Cota Máscima, y ahora ve Cota Máscima, y ahora ve Cota Máscima, y ahora ve Cota Máscima, y ahora ve Cota Máscima, y ahora ve Cota Máscima, y ahora ve Cota Máscima, y ahora ve Cota Máscima, y ahora ve Cota Máscima, y ahora ve Cota Máscima, y ahora ve Cota Máscima, y ahora ve Cota Máscima, y ahora ve Cota Máscima, y ahora ve Cota Máscima, y ahora ve Cota Máscima, y ahora ve Cota Máscima, y ahora ve Cota Máscima, y ahora ve Cota Máscima, y ahora ve Cota
+[03:31] Ahora vamos a verificar si el profesor está en clase, pues antes de ir a su cubículo
+[03:36] quiere saber si el profesor está en clase en este momento para no ir a mano, revésalo en la aplicación.
+[03:42] ¿Qué va a pasar?
+[03:44] ¿El juanés?
+[03:46] Era el que toro.
+[03:48] ¿Qué te pasa?
+[03:50] No sé, no alcanza a ver, pero...
+[03:52] ¿Estás así?
+[03:54] Sí.
+[03:56] ¿También este del 1 al 7?
+[03:58] ¿Qué tan fácil o qué tan difícil te pareció ver el horario del profesor?
+[04:02] Un 7.
+[04:04] ¿Un 7? ¿Fácil?
+[04:06] Ok.
+[04:08] Ahora vamos a identificar el piso y la ocupación del salón.
+[04:12] Tu siguiente clase es en el salón 209 del edificio E1.
+[04:18] Dime en qué piso está y si hay clase en este momento.
+[04:21] Es en el E1, en el salón 209.
+[04:33] 209.
+[04:35] Hay clases todo bien?
+[04:36] Sí.
+[04:37] ¿Tienes clase?
+[04:38] Sí.
+[04:39] ¿Tienes o está desocupado?
+[04:41] Pues, si es disponible.
+[04:43] Ah, estabas como...
+[04:45] ¿Qué es tan difícil que también te pareció?
+[04:48] Un 6.
+[04:49] Un 6?
+[04:50] Sí.
+[04:51] Ahora vamos a encontrar dónde comer.
+[04:54] En tu oro al libre tienes hambre y tienes que encontrar un lugar en el campus donde comer algo.
+[04:58] Usa la aplicación para saber dónde encontrar un lugar.
+[05:01] Pues...
+[05:03] Pues aquí, en la computería.
+[05:10] ¿Qué es tan difícil o qué tan fácil pareció encontrar lugar?
+[05:14] Un seto.
+[05:15] ¿Y ahora quieres encontrar un baño cercano a ti?
+[05:19] ¿Cómo encontrarás un baño cercano a eso?
+[05:22] Es aquí.
+[05:24] Ok, sí.
+[05:26] Ahora vamos a un último cuestionario.
+[05:29] ¿Qué es este?
+[05:31] ¿Qué es esto?
+[05:33] Eso es, llenando con muertes.
+[05:37] Una, dos, tres.
+[05:42] ¿Verdad?
+[05:44] ¿Verdad?
+[05:46] ¿Qué es esto?
+[05:48] ¿Qué es esto?
+[05:50] ¿Qué es esto?
+[05:52] ¿Qué es esto?
+[05:54] ¿Qué es esto?
+[05:56] ¿Qué es esto?
+[05:58] ¿Qué es esto?
+[06:00] ¿Por qué se paraba?
+[06:32] ¿Puedes ver?
+[06:35] ¿Puedo ver?
+[06:37] ¿Quién es el?
+[06:39] ¿Quién es el?
+[06:41] ¿Quién es el?
+[06:43] ¿Pues en tu vida deberías ser un parecido a esto, no?
+[06:46] ¿Pues en tu vida deberías ser un parecido a esto, no?
+[06:48] ¿Pues en tu vida deberías ser un parecido a esto, no?
+[06:50] ¿Pues en tu vida deberías ser un parecido a esto, no?
+[06:52] ¿Pues en tu vida deberías ser un parecido a esto, no?
+[06:54] ¿Pues en tu vida deberías ser un parecido a esto, no?
+[06:56] ¿Pues en tu vida deberías ser un parecido a esto, no?
+[06:58] ¿Pues en tu vida deberías ser un parecido a esto, no?
+[07:00] ¿Pues en tu vida deberías ser un parecido a esto, no?
+[07:02] ¿Qué fue lo más fácil de hacer con la aplicación?
+[07:14] ¿Qué consideras que fue lo más fácil?
+[07:17] y después...
+[07:19] Ojalá truces
+[07:21] No, a mí yo creo que no es difícil
+[07:26] Oblicar los ejercicios
+[07:29] Y que fue lo más difícil o lo que se hizo más confuso
+[07:34] Yo no sé cuántos ejercicios lo gustaba por ser más difícil
+[07:39] Como los fujijos los conocer
+[07:41] Pero qué fue lo que más te gustó
+[07:44] ¿Qué fue lo que a menos te gustó?
+[07:54] ¿De cuánto antes que estés en las hojas?
+[07:58] ¿Tienes tu espada ahí?
+[08:00] ¿Hay algo que cambiarías?
+[08:02] ¿No?
+[08:04] ¿Algo más que quieras comentar?
+[08:07] ¿No?

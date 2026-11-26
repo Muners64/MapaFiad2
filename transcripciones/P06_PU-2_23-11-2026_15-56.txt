@@ -1,0 +1,179 @@
+[00:00] Hola, buenos días y gracias por venir. Mi nombre es Manuel Solís y vamos a tomar notas. Estamos
+[00:07] evaluando Mapa FIAD, una aplicación para orientarse en la facultad de ingeniería que
+[00:10] tiene tu diseño, evaluamos la aplicación y no a ti. Si algo te gusta trabajo, es culpa
+[00:14] del app y eso nos ayuda, pero puedes para arreglarte cuando gustes.
+[00:17] Vamos a iniciar con la primera pregunta. Bueno, la primera tarea es activar la ubicación.
+[00:23] y ahorita ya uno se me va a pegar y le picaste en aceptar la ubicación, entonces pues ahora
+[00:31] queremos saber que te ubiques en el mapa, a ver si puedes ubicar.
+[00:34] ¿Dónde estoy yo?
+[00:35] Sí, donde estás tú.
+[00:36] Pues veo todos los iconos que hay en la aplicación y yo creo que estoy aquí en la biblioteca
+[00:46] donde está mi dice, no sé cómo se llama ese icono, pero sé que se refiere que yo estoy ahí pues.
+[00:51] En ese icono azul.
+[00:54] Ok. Al final de la tarea vamos a hacer una pregunta que es, uno siendo muy difícil y cinco siendo muy fácil
+[01:01] que tan difícil lo que es tan fácil que pareció a la tarea de ubicar?
+[01:05] Eh, fácil.
+[01:07] Fácil.
+[01:08] Ah, del 1 es 5 ¿no?
+[01:10] 5 es la más fácil ¿no?
+[01:11] 5 no más.
+[01:12] 5, 5.
+[01:13] Vamos a comenzar con la tarea número dos, que es configurar los iconos del mapa como
+[01:17] mencionas. El mapa se va a haber muy cargado de iconos y no deja ver muy bien los edificios.
+[01:21] Usa la configuración del mapa para dejar visibles solo los iconos de baños y cafetería.
+[01:26] Ok.
+[01:27] ¿Cómo lo lees?
+[01:28] Para, pues voy a buscar unaificación que hay, que tengo.
+[01:32] Viendo aquí a la derecha tengo unas sectiones para, para, pues ver que hay.
+[01:39] voy a aplicarle al primero a ver qué hace, ok este es mi ubicación, lo voy a dejar activado,
+[01:45] voy a aplicar el segundo que me cientra, ok, aplicar al tercero que es de cambiar el tipo de mapa y
+[01:55] pues por último voy a irme a configuraciones y aquí está la, lo que me pediste? y cuándo me
+[02:03] ¿Prediste?
+[02:04] Quitar todos, solamente dejar los iconos de baños y cafeterías.
+[02:08] Ok.
+[02:09] Entonces de baños ahí está, biblioteca no, no, no, cafetería así.
+[02:15] Y eso los voy a dejar ahí, porque creo que es...
+[02:18] Ok.
+[02:19] La tarjeta del, siendo uno muy difícil, sin como es fácil,
+[02:23] ¿qué tan difícil que tan fácil te pareció la tarjeta?
+[02:26] No, poner un cuatro, porque yo creí que iba a ser el tercero,
+[02:30] el de las teapas del tipo de mata, pero no, fue el de la baja de configuración.
+[02:34] Ahora vamos a ir con la terreno número 3, que es trazar una ruta en un edificio, estás en el punto de inicio, hoy tienes clases en el edificio e40dil y no sabes cómo llegar, puse la aplicación para saber cómo llegar al e40dil.
+[02:49] Ok, entonces voy a buscar el buscador, e40, aquí me aparece lo va a picar el edificio y va a picar como llegar, me gusta la información, es interesante y pues como llegar
+[03:10] y me marca como diferentes rutas, eso me gusta
+[03:15] también siendo del 1 al 5 que es tan difícil y que tan malo te parece
+[03:19] ese ha sido un 5, está fácil
+[03:22] me gusta esa que siempre se mire el buscador arriba
+[03:28] ahora vamos a encontrar el número 5 que es encontrar el cubículo de algún profesor
+[03:33] estás en la biblioteca y necesitas ir a asesorías con el profesor Héctor Sotarán
+[03:38] encuentras su oficina y pues su cubículo
+[03:42] ok voy a intentar otra vez con el buscador como no sé nada del profeso hasta dónde se encuentra
+[03:52] voy a buscar su nombre tal vez funciona y sí lo pico a su nombre y pues aquí me está toda su
+[04:02] información quiere que como llegar también no fue le pico a su nombre ok me está su horario
+[04:14] aquí, o sea que tenía 45, ¿cuál era la tarea?
+[04:25] Era la tarea número 5.
+[04:27] ¿Qué usaré en contra?
+[04:29] Ya, ya, ya.
+[04:30] Ok, entonces del 1 al 5, qué tan difícil es que tengo 7%
+[04:33] Igual, 5.
+[04:34] En 5.
+[04:35] ¿En dónde vamos a pasar?
+[04:36] Vamos a poder en 4.
+[04:37] Porque tuve suerte en buscarla ahí, tal vez podrías poner una cosa que, a parte
+[04:46] ¿Dónde crees que buscas profesores?
+[04:48] Sí.
+[04:49] Sabes que buscas profesores ahí.
+[04:52] Ok.
+[04:53] Ahora vamos a ir con la terreno número 6, que es verificar si el profesor está en clase.
+[04:57] Antes de ir al cubículo, quieres saber si el profesor actor está en clase en este momento
+[05:01] para no ir en vano.
+[05:02] Revisalo en la aplicación.
+[05:03] ¿Cómo lo es?
+[05:04] Eso voy a ir adelante ahorita.
+[05:06] Pero igual, ya busqué el profesor, ya me encontré, le picó a su tarjeta y aquí donde dice
+[05:11] hay un único horario, eso me ayuda, le pico y pues ahí está tu horario de todas las semanas.
+[05:17] ¿Y está ahorita disponible o está en casa?
+[05:21] Hoy es lunes, 3 de la tarde, está ocupado.
+[05:30] Está ocupado, sí.
+[05:32] Ok, también este del 1 al 5 que es tan difícil que tampoco se te pareció.
+[05:36] ¿Está lejos?
+[05:37] ¿Está la sencilla?
+[05:38] Sí, 5, sí.
+[05:39] Ok.
+[05:40] Ahora vamos a identificar el piso y la ocupación de un salón.
+[05:44] Estás ahorita en la biblioteca, pero quieres ir al E1 al salón 103.
+[05:50] Dime en qué piso se encuentra y si hay clase en este mojano, en el edificio E1 en el salón 103.
+[05:55] Cuida el buscador, o buscar E1, selecciono.
+[06:01] Me voy a ir a la sección de salones.
+[06:04] Doble a estos tres salones.
+[06:06] 130, ¿verdad?
+[06:07] Sí.
+[06:08] Busque el aula 103, aquí está, le pico igual que...
+[06:11] en el paso entero, o sea, en el metro entero
+[06:14] y veo que estoy ocupado todo el día
+[06:18] así que hoy lunes a las 3, 4, 1, 9 está ocupado
+[06:24] así inglés
+[06:26] ¿Qué es tan difícil o qué es tan fácil de parecido revisar que está ocupado?
+[06:30] igual, está fácil, cinco
+[06:32] me gusta que este el proceso sea el mismo en todas las...
+[06:35] a los tipos de buscas
+[06:37] ok, ahora vamos a ver con el hotel número 8
+[06:39] que es encontrar un lugar en donde comer.
+[06:42] Hace dónde estamos en tu hora libre y tienes a...
+[06:45] quieres encontrar un lugar dentro del campus para comer algo.
+[06:48] Usar la aplicación para encontrar.
+[06:50] Ok.
+[06:51] Primero voy a ir al principal y voy a hacer un mapa así...
+[06:55] grande.
+[06:58] Suena de comer.
+[07:00] Pues yo buscaría los iconos, ¿no?
+[07:02] Y pues ya encontré una cafetería y le podría aplicar a cómo llegar.
+[07:07] No sé si hay otra forma de hacerlo.
+[07:12] Sí, puedes buscar si quieres.
+[07:13] Ya encontré, pero voy a intentar buscar acá, tal vez funcione.
+[07:18] Comida o comida. Cafeteria.
+[07:21] Toasteries.
+[07:22] Ahí sí, también puedo buscarlo aquí.
+[07:25] Ok.
+[07:26] También.
+[07:27] ¿Qué tan difícil y qué tan fuerte te pareció?
+[07:30] Fácil.
+[07:34] Voy a poner un 4.
+[07:36] Porque tal vez si no tuviera los iconos activados,
+[07:39] se me olvida activarlo cuando ven encontrar aunque tal vez te tiene la forma de buscarlo
+[07:44] en el buscador así que cuatro por ser crítico pero
+[07:48] vamos a ir con una última tele que es la tele número 9 que es encontrar un baño cerca de ti
+[07:54] ahorita estamos en el botecas entonces necesitas ir al baño encuentran un baño
+[07:59] cerca de ti voy a estar en la misma estrategia hace rato pero como hay tantos opciones voy a
+[08:06] buscar donde estoy yo primero, cuando pico, me acercó a un estoy así que está fácil,
+[08:14] busco el que estemos cerca de mí, pero está este, y también la opción que puedo hacerle
+[08:20] baño supongo, de unos baños, este no me va a decir para buscar el cual está más cerca de mí,
+[08:31] porque no sé dónde viendo los edificios, pero ya viendo el mapus y está sencillamente identificado
+[08:38] no lo estoy de más cerca.
+[08:40] Ok.
+[08:41] Eso sería en todas las tareas,
+[08:42] entonces ahora vamos a ir con el formularo
+[08:44] que te había mandado.
+[08:48] Doctor, ¿ya puedo agregar algo?
+[08:49] Ah, sí, sí, sí.
+[08:52] Yo me centraba mucho en la que arriba, ¿no?
+[08:55] Ajá.
+[08:56] Y no me di cuenta que abajo
+[08:59] te dicen cuál es la más rápida.
+[09:01] Ah, la verdad.
+[09:02] Ajá, la verdad más rápida y otras opciones.
+[09:05] ¿Le gusta?
+[09:06] Ok.
+[09:08] Y pues, ¿framularme?
+[09:10] ¿Qué fue lo más fácil de hacer con una aplicación?
+[10:18] Lo más fácil...
+[10:20] Los iconos me gustaron, están tan bien.
+[10:27] También me gustó esta parte fácil, cada donde estoy porque le puedo aplicar rápidamente el botón este
+[10:34] y me acercan donde estoy yo.
+[10:36] Yo creo que lo más fácil es encontrarme donde estoy yo en un mapa.
+[10:39] ¿Y ahora qué fue lo más difícil o lo que más test te confundió?
+[10:44] No es difícil, pero me confundió esta parte de configuración.
+[10:48] Yo cuando veo, estoy cuando pienso que es una configuración de la aplicación
+[10:51] y no que es la configuración del mapa en sí.
+[10:55] ¿Qué fue lo que más te gustó de mi papel?
+[10:59] Esto, lo de las rutas.
+[11:03] Y las rutas, o sea que me hice cuáles la forma más fácil de llegar,
+[11:09] la más rápida y también que hay varias opciones para encontrar lo que quiero hacer y que fue lo
+[11:18] que menos te gustó lo que no te gustó que no gustará pues otra vez este no es de la
+[11:29] mappa o sea los iconos de la que mostré aquí con los quiero que estén y en sí no está eso
+[11:42] o sea, el buscador me gustó. Creo que el buscador es lo más útil que tenia.
+[11:50] ¿Algúite en Berías?
+[11:54] Eso, la que ya la dije.
+[11:56] Si que otra cosa, no se...
+[11:59] Ya sea, no se, colores, tipo el data.
+[12:05] Va a poner todos los iconos a ver.
+[12:07] No, tan claro los iconos.
+[12:12] ¿Hay algo más que quieres comentar?
+[12:14] Yo creo que si hubiese la data.
+[12:17] Si lo veis.
+[12:20] Si están todos, todos, todos las edificios que hay.
+[12:28] Hay algunos, pero la verdad es que no.
+[12:33] Porque yo más o menos conozco, pero si me voy a trabajar otra facultad,
+[12:39] no de caciencias o algo, estaré bien.
+[12:41] Pero pues eso ya no es de la información.
+[12:45] Perfecto.

@@ -1,0 +1,145 @@
+[00:01] Bien, vamos a iniciar.
+[00:03] Muchas gracias por haber llenado.
+[00:05] Sí.
+[00:06] Vamos a iniciar con la primera actividad,
+[00:08] que es la briga de Mapa FIAD, ahorita ya lo vamos a ver.
+[00:12] Este es en el campo y quieres saber en qué parte estás ahora,
+[00:16] cómo lo harías?
+[00:17] Con el...
+[00:19] Ah, ya lo podemos iniciar.
+[00:20] Ah, eso es paso.
+[00:21] Utilizad esto.
+[00:24] Estoy en el campo, si quiero saber dónde voy, ¿no?
+[00:26] ¿Dónde estás ahorita?
+[00:28] Aquí en el di...
+[00:29] ¿Cómo supiste que salga en el día?
+[00:31] Ah, porque tiene marcado la desada, la ubicación, el simbolito.
+[00:36] Del 1 al 7, que están siendo uno muy difícil y 7 muy fácil,
+[00:42] ¿qué tan difícil o qué tan fácil te pareció?
+[00:44] Ah, 7, muy fácil.
+[00:46] Ahora vamos a configurar lo que viene siendo los íconos.
+[00:49] El mapa se ve muy cargado de íconos y no te deja ver bien los edificios.
+[00:52] Usa la configuración del mapa para dejar visible solamente los iconos de baños y cafeterías.
+[00:57] ¿O qué en baños y cafeterías?
+[01:00] Sí, usar la configuración del malo.
+[01:02] ¿Cómo lo es?
+[01:05] Pues supongo que es aquí en el de configuración
+[01:08] y ya no más de quinto seleccionado los que no son baños y cafeterías,
+[01:12] sino cafeterías diferentes.
+[01:14] Pues quinto la biblioteca, las canchas, estacionamientos
+[01:18] y la tienda, y ahora me quedan los dos.
+[01:22] ¿También del 1 al 7 qué tan difícil o qué tan fácil te pareció?
+[01:25] 6
+[01:27] ahora vamos a trazar una ruta a un edificio
+[01:29] esta es en oritento.inicio
+[01:31] hoy tienes clases en el salón
+[01:33] en 34 y no sabes como llegar
+[01:35] usa la aplicación para saber como llegar al 34
+[01:37] como lo harías
+[01:39] bueno no se
+[01:43] pues le piqué el edificio
+[01:45] no funciona como un mapa
+[01:47] como el normal
+[01:49] pues le piqué el edificio y ya no me imagino que le pico aquí en como llegar
+[01:51] y se traza
+[01:53] también del 1 al 7 que tan difícil que tan fácil es para el simple
+[01:56] 7?
+[01:57] 7
+[01:58] ok, ahora vamos a quitar algo en el número 4
+[02:01] que es quitar la ruta y cambiar el destino
+[02:03] ok
+[02:04] ya no va a ser el 8 de 4, ahora tienes que ir al edificio e1
+[02:07] e1
+[02:08] busque el edificio y te vas a la ruta
+[02:10] ok, voy a quitar este y supongo que ahora tengo que picarle al camino
+[02:15] ok, también del 1 al 7 que tan fácil que tan difícil es
+[02:18] 7
+[02:19] 7
+[02:20] ahora vamos a encontrar el cubículo de algún profesor
+[02:22] ¿Qué?
+[02:23] Necesitas ir a asesorías con el con profesor que se llama Héctor Satarain.
+[02:28] ¿Qué?
+[02:29] Encuentra en qué piso y en qué oficina está su cubícula?
+[02:32] ¿Cómo lo harías?
+[02:35] Ah, es buena.
+[02:37] Bueno, no sé si es aquí en la lupita.
+[02:41] Se llama Héctor Satarain.
+[02:42] Héctor.
+[02:43] Ah, ok, ok.
+[02:45] Héctor.
+[02:45] Ah, ok, muy bien.
+[02:47] Bueno, pues ya lo busqué.
+[02:49] Ya me sale.
+[02:50] ¿En qué edificio y en qué oficina es?
+[02:52] en el edificio de 55, en la oficina 14.
+[02:58] ¿Qué tan difícil o qué tan fácil te pareció la tarea?
+[03:02] 5, más o menos, porque no sabía cómo.
+[03:05] Ahora vamos a comentar así, es verificar si el profesor está en clase.
+[03:09] Antes de ir al cubículo, quieres ver si el profesor está en clase en este momento para no ir a mano.
+[03:14] ¿Revisarán la aplicación cómo lo harías?
+[03:16] Bueno, aquí en el calentario, donde estás su nombre.
+[03:19] ¿Está en clases o no?
+[03:21] No, no está en clases, de hecho no sale nada.
+[03:26] ¿De lo 1 al 7 que tan difícil que tan fácil?
+[03:30] 7.
+[03:31] Ahora vamos a encontrar un lugar, vamos a edificar el piso y la ocupación de un salón.
+[03:37] Tu siguiente clase es en el salón 209 en el edificio E1.
+[03:41] Verifica en dónde está y si hay clases en este momento.
+[03:44] Bueno, 209 ¿eh?
+[03:52] Si
+[03:59] No, acabo de terminar la clase
+[04:01] Bueno, no hace rato
+[04:03] ¿Qué tan difícil o qué tan fácil pareció?
+[04:05] 6
+[04:06] Un 6
+[04:07] Ok
+[04:08] Ahora vamos a encontrar un lugar donde comer
+[04:11] Por ejemplo, estás en tu hora libre y tienes ámbito
+[04:14] ¿Quieres encontrar un lugar dentro del campus donde puedas comer?
+[04:17] ¿Usas la aplicación para encontrarlo?
+[04:19] Pues le pico al icono del cafecito
+[04:22] y esa es la cafetería que es el carrito del...
+[04:26] el que está en el 55
+[04:28] ¿Qué tan difícil que te va a hacer para este?
+[04:30] 7
+[04:31] Ahora vamos a hacer una última tarea
+[04:33] que es encontrar un baño cercano
+[04:35] Necesitas ir al baño y pues ocupas de encontrar un baño cercano
+[04:38] ¿Cómo lo harías?
+[04:39] Pues le pico al que está más sequita de mi icono donde estoy
+[04:42] ¿Qué es aquí?
+[04:44] ¿Qué es tan difícil que te parece encontrar un baño?
+[04:46] 7
+[04:48] Ahora vamos a ir con este último formulario
+[04:52] ¿Tú quieres llegar temprano?
+[04:54] Creo que me gusta
+[04:56] No, no, sí
+[05:06] Pensé que la pafía de los es fácil
+[05:12] Directo a la playa, para la conpa pa' acá, ¿no?
+[05:15] Y a la forma, con lo que vas a llevar a lobo, si, si.
+[05:18] O sea, cuando tú te metes ya aquí en centro, ¿sabes?
+[05:20] Era un pedópte, veílo, andaba con mi pinche, y...
+[05:23] con un...
+[05:24] con un putero en el centro...
+[05:27] en el centro de Iguacuí, un chingo, en los que partas, ¿no?
+[05:30] para el centro, sí.
+[05:31] Es que me acabo el parcero.
+[05:37] Vamos a hacer una última cuestión ahora, hablado.
+[05:39] ¿Qué fue lo más fácil de hacer con la aplicación?
+[05:42] Creo que...
+[05:45] Yo creo que poder traser la ruta.
+[05:47] Una ruta?
+[05:48] Ajá.
+[05:49] ¿Qué fue lo más difícil o lo que más te confundió?
+[05:52] Bueno, más que nada el buscar al maestro.
+[05:55] Ajá.
+[05:56] ¿Qué fue lo que más te gustó de Mapa Fiat?
+[05:59] Me gustó que sale el horario de los maestros y sales están en clasión.
+[06:04] ¿Y qué fue lo que menos te gusta?
+[06:08] Yo creo que...
+[06:13] Ah, a lo mejor... bueno, no sé, pero a lo mejor cuando le piqué a Leuno que me mandó al baño,
+[06:21] que me diera Leuno, pero bueno, me molesto, pero...
+[06:24] ¿Algo que cambiarías de la aplicación?
+[06:26] No, de chiste a mi padre.
+[06:28] ¿Hay algo más que que se comenta?
+[06:30] No, está muy padre, la verdad, muy bien.

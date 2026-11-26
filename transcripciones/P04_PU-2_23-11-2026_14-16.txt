@@ -1,0 +1,123 @@
+[00:00] Ok, pues vamos a comenzar. Ya hiciste los dos formularios, entonces vamos a comenzar con la grabación.
+[00:05] Bueno, primero que nada, pues muchas gracias por venir. Mi nombre es Manuel Solis, vamos a estar tomando notas.
+[00:11] Estamos evaluando lo que es la aplicación de Mapa FIAD, una aplicación para alentarse en la facultad de ingeniería de tritura y diseño.
+[00:18] Pues evaluamos la aplicación, no a ti, si has algo de cosas de trabajo, es culpa la app y eso nos ayuda.
+[00:23] Puedes parar o retirarte cuando quieras.
+[00:25] Vamos a comenzar con la primera tarea, que es activar la ubicación.
+[00:30] Cuando abro esta mapa, esto es lo primero que aparece, abro en el celular, estás en el campus y quieres saber en qué parte estás ahora, cómo lo harías.
+[00:38] Ok, ok, veo que tengo que dar permiso, así que se les voy a dar ubicación, permitir,
+[00:50] estoy viendo un mapa y veo un indicador que parece ser mi ubicación actual y aparezco
+[00:59] cerca de Arbureoteca. Ok, ok, me recuerdas la tarea número uno.
+[01:07] del 1 al 5 que tan fácil o difícil te pareció siendo uno muy difícil y sin como muy fácil
+[01:16] activar la ubicación muy fácil, te va a poner directamente nada más abrir la ubicación
+[01:21] y se está bien. Ahora vamos a ir con la tarea número 2 que es configurar los iconos del mapa
+[01:28] el mapa se ve muy cargado de íconos y nos deja ver bien los edificios, usa la configuración
+[01:34] del mapa para dejar visibles los íconos de baños y cafeterías solamente. Ok, a ver,
+[01:40] este veo un icono al lado derecho de la pantalla, de enganaje, de pico y veo varios puntos en
+[01:50] tres y no más dejo los de cafetería y baños ¿verdad? Sí. Ok, puedo quitarles de tiendas,
+[01:57] estacionamientos, canchas deportivas, loteca y listo.
+[02:03] Allí no más veo baños y cafeterías.
+[02:07] También siendo del 1 al 5, ¿qué tan fácil o qué tan difícil te pareció?
+[02:12] Muy sencillo, este 5 es muy fácil.
+[02:17] Ok, ahora vamos a cuantar el número 3, que sería trazar una ruta a un edificio.
+[02:23] Estás en el punto de visorita, entonces tienes clases en el edificio E40-DIB
+[02:28] y no sabes cómo llegar, usa la aplicación para saber cómo llegar.
+[02:32] Ok, este...
+[02:34] Ver mapa, ya vi el E40-DIB, lo pude seleccionar
+[02:41] y me aparece la opción e información de edificio
+[02:45] y me aparece la opción de cómo llegar
+[02:47] y se me trae un mapa directamente hacia el edificio.
+[02:53] Siendo también del 1 al 5, que es tan fácil que tiene 10, que parece 5, muy fácil llegar a
+[03:03] seleccionar a qué edificio que es dirigirte.
+[03:09] Ok, vamos a ir con el terreno número 4, que es quitar la ruta y cambiar de destino.
+[03:13] Cambiaste de planes, ya no va a salir 40 d, ahora tienes que ir al edificio e1,
+[03:18] quita la ruta y busque el edificio e1.
+[03:21] Al poner la ruta me despregó un pequeño menú.
+[03:25] Supongo que se va a quitarla con la X que aparece la pequeña ventana que se despregó.
+[03:32] Sí, se quitó.
+[03:35] Y ahora voy a seccionar el 1 como había hecho previamente.
+[03:38] Me apareció una ventana con información y el botón de cómo llegar.
+[03:42] Y me volvió a despregar la ruta hacia el edificio.
+[03:46] Ahora vamos a ir con el 1 al 5, que es tan difícil.
+[03:52] Este 5 es muy fácil. Volver a quitar una ubicación que ya había seleccionado y cambiarla por otra.
+[04:02] Ahora vamos a ir con la tarea número 5, que es encontrar el cubículo de algún profesor.
+[04:09] Estás ahorita en la biblioteca, en las asesorías con el profesor Héctor Sotarain.
+[04:15] Encuentra en qué piso y en qué oficina está su cubicul.
+[04:18] Ok, en qué... en qué edificio?
+[04:22] En el piso y en el cubicul.
+[04:24] Héctor Sotarain.
+[04:25] ¿Qué quiere decir?
+[04:26] ¿Cómo llegará?
+[04:33] ¿Qué quiere decir?
+[04:43] Ok, seleccioné la barra de busca de la aplicación
+[04:54] y compone el nombre del profesor.
+[04:58] se van reduciendo la cantidad de búsquedas y me pone Héctor Sarare, supongo que podría seleccionarlo
+[05:09] y ya me dice que es oficina 14 del edificio, es 55.
+[05:14] ¿También del 1 al 5, que es tan difícil, o que tan fácil te pareció?
+[05:21] Me pareció fácil, un 4, le pondré, sí, le pondré un 4.
+[05:28] Ahora vamos a ir con la tarea número 6, que es verificar si el profesor está en clase.
+[05:35] Antes de ir al cubículo, quieres saber si el profesor Héctor Satarán está en clase en este momento.
+[05:40] Para no ir en vano, revisan una aplicación.
+[05:44] Ok, ahora como ya lo busqué, no me voy a darle a seleccionar al profesor.
+[05:53] y me aparece que abajo de su nombre me aparece un indicativo que dice en clase ahora
+[06:02] y me pone en la materia en la que está
+[06:05] entonces está ocupado ahorita?
+[06:06] si, está ocupado
+[06:07] también del 1 al 5 que es tan difícil y que tan fácil te parece a la 3
+[06:12] este 1 al 5 es muy fácil ver como el estado que está el profe, si ocupado o desculpado
+[06:20] ok
+[06:21] ahora vamos a identificar el piso, ahora vamos a identificar un piso y una ocupación en salón
+[06:30] ahora estamos en el edificio E1, tu siguiente clase es en el salón 103
+[06:36] dime en qué piso se encuentra y si hay clase en este momento
+[06:40] en el E1 edificio 103
+[06:43] Salón 103, ahora 103 y me dice que está ocupadora.
+[07:16] Entificado el piso y la ocupación de un salón,
+[07:19] es la tarea número 7, del 1 al 5, qué tan fácil, qué tan difícil te parece?
+[07:23] Un 5 está fácil de encontrar también.
+[07:28] Ahora vamos a encontrar en donde comer,
+[07:33] supongo que es toda libre y tienes hambre.
+[07:35] bien es hambre, quieres encontrar un lugar dentro del campus para comer algo, usa la aplicación
+[07:39] para encontrarlo. Ok, ok, este con ayuda de los filtrados de punto
+[07:46] interés creo que no me voy a dejar de las cafeterías y en el mapa voy a ver los dos
+[07:51] puntos de interés para ir a comer, así que voy a seccionar la cafetería y voy a poner
+[08:01] como llegar y ya me despliego el camino también del 1 al 5 que es difícil y que tan bonito
+[08:11] parece un 5 está muy bien en la que puedo ser exenado más como puedo ver las cafeterías
+[08:20] o directamente al único lugar donde que ve vamos a ir con el último tarea que es
+[08:27] el terreno número 9 que es encontrar un baño cercano está en la hilo teca y necesitas
+[08:32] Encuentro un baño cerca de ti.
+[08:34] Ok, cambio de cafeterías a baños
+[08:38] y me muestra que en base a mi ubicación actual
+[08:44] el más cercano es el de la biblioteca central.
+[08:48] Pues muchas gracias por ser en todas las tareas
+[08:50] ahora vamos a responder el último cuestionario
+[08:52] Ok
+[08:53] Esto
+[10:06] Ok, ahora vamos a hacer un último cuestionario al hablado
+[10:09] La pregunta número uno es
+[10:11] ¿Qué fue lo más fácil de hacer con la aplicación?
+[10:13] que fue lo más fácil fue seleccionar los edificios en el mapa para ver la información de éste y
+[10:24] seleccionar la opción de cómo llegar a ellos. Ok, que fue lo más difícil o lo que más te confundió?
+[10:30] Lo que más me confundió fue tal vez encontrar no los edificios sino las salones o algún
+[10:40] una oficina de algún profesor, un poco o menos.
+[10:48] ¿Qué fue lo que más te gustó del mapa fiar?
+[10:51] Del mapa fiar fue la forma en la que tiene todos los puntos de interés del campus,
+[11:06] Ya sea para saber dónde están todos los baños, o las canchas deportivas, cafetidías, tiendas, etcétera.
+[11:15] ¿Y qué fue lo que menos te gustó?
+[11:17] Lo que menos me gustó es que tal vez al seccionar el edificio...
+[11:33] No, pensando ahora, no me gustó nada de la aplicación.
+[11:41] ¿Qué vas a decir?
+[11:44] Bueno, ¿qué cambiarías de la aplicación?
+[11:47] ¿Algo que pudieras cambiar que tú dijeras?
+[11:49] Si yo lo hice lo diferente, yo hice lo diferente.
+[11:51] Si yo lo hice diferente, sería...
+[11:54] Me parece muy...
+[12:04] Entitura de la aplicación, muy sencillo de utilizar.
+[12:07] No me cambia de nada.
+[12:08] ¿Hay algo más que quieres comentar?
+[12:10] Este...
+[12:12] No, todo bien.
+[12:14] ¿Algo que te gustaría que tuviera?
+[12:16] Algo que me gustaría que tuviera.
+[12:19] No, me parece muy completa la aplicación.
+[12:29] Bueno, muchas gracias.
+[12:31] Vamos a terminar con la grabación.

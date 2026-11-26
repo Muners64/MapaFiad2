@@ -1,0 +1,186 @@
+[00:00] Mi nombre es Manuel Zulis y vamos a tomar notas.
+[00:02] Estamos evaluando el mapa para FIAD,
+[00:03] una aplicación para orientarse en la facultad.
+[00:05] Y pues evaluamos la aplicación y no a ti.
+[00:07] Si algo te gusta el trabajo, pues es culpa del app y eso nos ayuda.
+[00:11] Puedes parar o retrieverte cuando quieres.
+[00:13] Ya llena estos dos formularios, entonces,
+[00:15] pues vamos a iniciar con la primera tarea.
+[00:18] Que pues la primera tarea es ubicarte.
+[00:20] Pues imagina que vas a visitar la FIAD y quieres que la aplicación te muestre
+[00:24] en qué parte del mapa estás ahora.
+[00:28] OK, entonces, al momento de yo estar aquí, si quisiera ubicarme para llegar a la
+[00:34] universidad, tendré que picarle a la brújula.
+[00:37] OK. Al momento de yo picarle a la brújula, ya me manda directamente
+[00:42] al mapa completo de la fiat, en donde se pueden ver, pues, los edificios y lo
+[00:46] que viene siendo el mapa fiat. OK, muy bien.
+[00:52] Vamos ahora a, pues, iniciar con con la con la tarea número 2, que, pues,
+[00:57] es despejar el mapa. El mapa te parece muy cargado de íconos. Entonces vea configuración y quita
+[01:03] los ciclos que pues a ti no te interese. Ok, entonces yo al momento de ver el mapa le voy a
+[01:12] aplicar al engranaje que es el botón de configuración. Me aparecen múltiples opciones que son todos
+[01:17] los íconos que están presentes dentro del mapa como son los baños, la biblioteca, las
+[01:21] las ganchas, los estacionamientos, la cafetería y la tienda.
+[01:24] Ahorita, yo considero que solo me interesaría encontrar este estacionamiento, puesto que
+[01:31] es un punto importante que la gente esté interesada en ver.
+[01:38] Ok.
+[01:40] Y puedes ver los estacionamientos.
+[01:42] Quedan todos los estacionamientos, son aproximadamente ocho posibles, ya que aparecen en el mapa
+[01:48] fiat.
+[01:49] No. OK, pues ahora pues va a ser la la número tres que es pues dejar un carro, no?
+[01:58] Que vas a llegar a la universidad y pues en un carro en vas a dejarlo en un edificio
+[02:06] en el E1 encuentra cerca del E1 un edificio.
+[02:10] Bueno, es el encuentro cerca del E1 un estacionamiento.
+[02:14] OK, entonces al momento y yo creo buscar un estacionamiento.
+[02:17] estoy viendo que hay dos opciones, el buscar en los íconos de estacionamientos
+[02:25] que dicen el nombre de los estacionamientos pero sólo dicen ciertos
+[02:30] puntos estratégicos y también se podría el buscar estacionamiento en el
+[02:36] botón de la brujura para así poder encontrar estacionamiento en el E1,
+[02:44] entonces si pongo edificio E1 me pone el edificio y el estacionamiento más cercano es el estacionamiento
+[02:55] con área de monstruos secretos y la Facultad de Ciencias. Ok, ahora vamos con la número 4 que
+[03:06] puedes encontrar a una persona que pues tiene cita con el profesor Héctor Sattarain dime
+[03:14] en qué oficina y edificio está. ¿Cómo lo encontrarías?
+[03:19] Ok, si la propia, aparte de tener el, a dónde quiere decir, considero entonces que una persona podría
+[03:27] buscar el área de, de la brújula, poner el nombre de Héctor Satarain, ya parecería de manera,
+[03:35] aparece entonces bien, espero, obviamente nosotros queremos la Héctor Satarain y nos manda
+[03:41] y a la coincidencia de su cubículo al edificio de 55 me aparecen toda esa información importante
+[03:49] así como por ejemplo el salón lo que hay la información y también el cómo llegar al
+[03:54] porque al picarle el cómo llegar me mandaría a la correcta correcta que vamos a ir con la
+[04:05] tarea número 5 que es conocer un servicio pues al terminar este quieres conocer la
+[04:12] biblioteca, encuentrala en el mapa.
+[04:14] Ok, entonces lo que también se podría
+[04:20] hacer considero es volver a abrir el
+[04:24] ajustes y en todos los puntos de
+[04:26] interés que se muestran desbloquear lo
+[04:28] que viene siendo biblioteca y bloquear
+[04:30] ahora el este segmento que ya no
+[04:31] quiero para que así a su vez al momento
+[04:34] de yo salir de la configuración
+[04:35] solo me muestre el punto que quiero
+[04:37] que es la biblioteca central en la
+[04:40] cual al momento de yo picarle al
+[04:41] icono me explica un poco la
+[04:43] información de atención, lo que cuenta y pues el cómo llegar y en dónde está ubicado dentro del mapa fiat.
+[04:50] Ok, vamos a ir con la número cinco, no, con la número seis, que es este un camino sin escaleras, pues
+[05:03] imagina que vas con un familiar que no puede subir escaleras y quieres llegar a la uno por un
+[05:07] camino que pueda recorrer con rutas accesibles, como lo harías. Ok, aquí siento que,
+[05:13] que, mismamente, el menú de configuración lo siento cargado de buena manera, en el sentido
+[05:20] de que están los puntos que la gente más busca, a su mismo, esta configuración de accesibilidad
+[05:25] con las rutas accesibles es algo que es punto a favor por el hecho de que te voy a poder
+[05:31] mostrar. Lo que no veo aquí, bueno, el momento de que si por ejemplo le pongo el
+[05:35] E1 y al momento voy a darle el edificio, me sale el edificio, pero al cómo llegar,
+[05:41] la ruta completa, por ejemplo, me
+[05:46] marca la ruta completa, pero es
+[05:49] de no veo como tal una ruta
+[05:52] accesible más allá de lo que me
+[05:55] marca aquí, los puntitos en
+[05:59] blanco y negro, ¿No? O sea,
+[06:01] entonces, eso está un poco
+[06:03] confuso en general para la gente
+[06:05] completa, porque si bien marca
+[06:08] las rutas, yo al momento de
+[06:10] no me marca la ruta de manera clara y concisa, porque obviamente mucha gente no se le puede
+[06:18] por aquí soñé, a veces es confuso y es mejor que se ha explicado de una manera para que todos lo
+[06:24] puedan entender de manera rápida y consigan encontrar información. Ok, ahora vamos a ir
+[06:33] con la tarea número siete, que es comer algo. Entonces tienes hambre y quieres comer algo
+[06:39] dentro del campo. Encuentra algún lugar donde puedas comer algo dentro del campo.
+[06:43] Ok, entonces al momento de yo abrir el mapa de configuración, canso todo lo que tenía y al
+[06:53] momento darle a cafetería o tienda se abren las dos opciones que la persona podría considerar para
+[07:00] comer. Se marcan los tres puntos importantes que hay dentro de la fiesta, que es la cafetería,
+[07:06] la tienda, la tienda, la tienda y la
+[07:10] que también ofrece toda la
+[07:14] información tanto de los tres
+[07:17] puntos como pues de lo que se
+[07:19] podría vender y también pues
+[07:21] para no tener los pagos ¿no?
+[07:22] para que alguien nuevo,
+[07:24] visitante como por ejemplo es mi
+[07:25] caso pueda estar un poco más
+[07:27] preparado y saber cómo
+[07:28] responder ante eso.
+[07:30] Ok.
+[07:31] Ahora vamos a ir con la tarea
+[07:33] número 8 que es Buscaron
+[07:35] en el edificio E 45 y
+[07:40] necesitas ir a un baño.
+[07:42] Encuentra uno cerca de ese
+[07:45] edificio, del 45.
+[07:48] Ok, entonces, si yo estoy en el
+[07:51] 45, me voy al baño, me marca
+[07:54] todos los baños correspondientes
+[07:56] dentro del área, si bien son
+[07:58] varios, y al momento yo de estar
+[08:01] dentro del 45, si mando al baño
+[08:07] viene siendo la ruta más accesible dentro de el 45 a los baños más cercanos y a su vez
+[08:17] también me marca los que están al alrededor para que así la pues la persona tenga una
+[08:23] oportunidad de decidir a cuál ir o tener las opciones por si uno está cerrado o hay
+[08:31] un hipercance dentro de alguno. Ok, muy bien. Ahora vamos a ir con una taría en
+[08:38] número nueve que es llegar a un edificio, ok? Ahora imagina que estás en el campus y
+[08:45] necesitas ir al edificio e 40 dip, averigua cómo llegar. Ok, entonces si yo quisiera
+[08:58] llegar al e 40 que va entro yendo el dip, está la opción de en el buscador buscar
+[09:07] y aparecen distintas opciones, el estacionamiento, el lib y las distintas salas que existen dentro
+[09:16] del edificio. Al momento de seleccionar la zona me sale la información de cómo llegar,
+[09:23] de lo que contiene, los salones que contiene y más o menos también si hay cubículos y los
+[09:30] diferentes horarios de qué pudiera tener esto. Entonces yo llame la marca de buena manera para
+[09:39] así llegar al propio salón. Ok. Esas serían pues todas las las tareas. Vamos a vamos a
+[09:51] hacer un último bueno un último formulario que te lo voy a pasar aquí por mí. Ok.
+[09:56] ¿Qué? A ver que lo puedes pasar. A ver que lo puedes abrir.
+[10:03] Ok, ok. A ver. Está en la en el chat, perdón. Sí. Es este un
+[10:12] cuestionario. El uno es totalmente en desacuerdo y el cinco es totalmente de
+[10:17] afuera. Ok. Tengo que describir la pregunta de la respuesta o simplemente
+[10:25] responder. No, tú solamente tú. Ok, ok. Perfecto. Ok, ya quedó
+[10:57] respondido. Ok. Ahora, ahora sí el último, las últimas preguntas que pues, pues primero antes
+[11:05] que nada, muchas gracias por haberos podido hacer la entrevista y pues vamos a hacer las
+[11:10] últimas preguntas que, que fue lo más fácil de hacer con la aplicación. ¿Qué consigues que
+[11:14] fue lo más fácil de hacer? Siento que lo más fácil dentro de la aplicación es la búsqueda
+[11:22] y que lo que quieras buscar te salga explicado de buena manera. Me explico, por ejemplo,
+[11:30] cuando estábamos buscando al profesor Héctor salieron múltiples opciones, ¿no? De su cubículo,
+[11:36] puede también salir sus clases y lo mismo con los edificios, ¿no? En donde está ubicado,
+[11:41] las clases que tiene, los horarios, para la empresa, nadie sea visitante o alguien de nuevo
+[11:47] ingreso o que no esté muy familiarizado con un área muy grande y que tiene distintos edificios,
+[11:52] que te puedas, eso ayuda a que
+[11:59] te puedas al menos ubicar y ya
+[12:03] con con la propia guía del
+[12:06] de la aplicación moverte. Ok.
+[12:09] ¿Qué fue lo más difícil o lo que
+[12:12] más te confundió? Siento que el
+[12:15] hecho de, lo de las rutas, lo
+[12:17] de las rutas la verdad a mí sí me
+[12:19] confundió, el hecho de como
+[12:21] estaban acomodadas las rutas.
+[12:23] que eso se podría modificar un poco más que nada justo para la gente con problemas motrices o que
+[12:30] tengan alguna discapacidad para que encuentren una ruta más óptima y no se les haga complicado.
+[12:36] Ok. Y la tercera pregunta es ¿qué fue lo que más te gustó del mapa fiat?
+[12:42] Yo creo que es la cantidad de iconos que existen, que salen, o sea que sale todo lo
+[12:49] importante y lo que tú querías buscar, ¿no? La cafetería, los estacionamientos, baños,
+[12:54] de los edificios y que todo esté estructurado de manera que o si quieres dejar todo aunque
+[13:00] se vea un poco aglomerado de mucha información o si le puedes ir descartando cosas para que
+[13:08] solo busque lo que tú necesitas y lo que tú quieres saber. Entonces eso se me hizo un
+[13:13] punto favorito y que la verdad me gustó dentro del mapa fiat. Ok. Y que fue lo que menos
+[13:19] ¿Qué te gustó el mpaget?
+[13:22] Lo que menos me gustó, yo consideraría el hecho de la...
+[13:30] Las rotas accesibles, el hecho de que no se muestra de manera concreta.
+[13:39] Ok.
+[13:41] Que no se ve de manera fácil, digamos.
+[13:45] O sea, que es tampoco escondido o que falla eso, ¿no?
+[13:50] eso, ¿no? Y que alguien pueda tener algún problema con eso y se pueda ver afectado.
+[13:57] Ok. ¿Y qué cambiarías de la aplicación? De momento, solo eso. Siento que en todo lo
+[14:07] demás, en todos los aspectos posibles, no hay algo que yo mismo le cambiaría.
+[14:11] Ok. ¿Hay algo más que quieres comentarnos? ¿Cómo, por ejemplo, ¿cómo te gustaría
+[14:18] que se miraran las rotas accesibles que nos habías mencionado?
+[14:22] porque me gustaría que al momento de cuando yo estaba dando mi ruta me mandó
+[14:32] por una ruta normal, pero me gustaría que me diera las opciones, digamos en el
+[14:37] campus no siempre la gente va caminando
+[14:44] pues digamos en un camino predefinido, se pueden hacer distintas rutas, entonces
+[14:50] por ejemplo, si yo estoy en un punto A, no quiero que me muestre de punto A, punto B, sino por ejemplo
+[14:55] de punto A, punto B1, B2, o sea, como que hay distintas subrutas, que si bien una sea más larga,
+[15:02] una sea más corta, pues me de esa opción de poder escoger porque muchas veces hay un evento y
+[15:12] entonces la ruta que me puso en la aplicación, eso no lo tienen cuenta y pues o se me dificulta o
+[15:18] cerraron esa zona, o hay mucha gente y entonces también se hace un poco más el tránsito más difícil
+[15:24] por x o y, entonces también esas son como esas variables que si bien es difícil manejar, que se
+[15:33] podría manejar mediante horarios y que se meta sea algún evento como la semana fiat, creo que así se
+[15:41] llama, pues que tenga esos eventos y lo que existe, lo que hay y también lo tenga en
+[15:47] cuenta el mapa para que te dé la información acorde lo que estás viviendo.
+[15:52] Ok, como que no tanto la ruta es óptima sino que rotas alternas.
+[15:58] Claro, sí, para que tengas tú la posibilidad de escoger y decir si quieres irte por la
+[16:04] ruta alterna o si te quieres ir por la ruta óptima.
+[16:07] Ok, que pues eso sería todo, mucho gracias.
