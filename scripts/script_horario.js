@@ -2,6 +2,20 @@
     const cacheMemoria = new Map();
     let overlayEl = null;
 
+    function sincronizarAlturaViewportHorario() {
+        const alturaVisible = window.visualViewport
+            ? window.visualViewport.height
+            : window.innerHeight;
+
+        if (alturaVisible && alturaVisible > 0) {
+            document.documentElement.style.setProperty('--horario-vvh', `${Math.round(alturaVisible)}px`);
+        }
+
+        if (window.scrollY !== 0) {
+            window.scrollTo(0, 0);
+        }
+    }
+
     function formatearNombreProfesor(titulo, nombre) {
         const t = String(titulo || '').trim();
         const n = String(nombre || '').trim();
@@ -109,6 +123,25 @@
                 cerrarHorarioSalon();
             }
         });
+
+        window.addEventListener('resize', function () {
+            if (overlayEl && overlayEl.classList.contains('abierto')) {
+                sincronizarAlturaViewportHorario();
+            }
+        });
+
+        if (window.visualViewport) {
+            window.visualViewport.addEventListener('resize', function () {
+                if (overlayEl && overlayEl.classList.contains('abierto')) {
+                    sincronizarAlturaViewportHorario();
+                }
+            });
+            window.visualViewport.addEventListener('scroll', function () {
+                if (overlayEl && overlayEl.classList.contains('abierto')) {
+                    sincronizarAlturaViewportHorario();
+                }
+            });
+        }
     }
 
     function aclararColorHex(hex) {
@@ -248,6 +281,7 @@
 
     async function abrirHorarioSalon(identificador, nombreFallback = '', tipoEspacio = 1, datosExtra = null) {
         crearComponenteDOM();
+        sincronizarAlturaViewportHorario();
 
         const esCubiculo = Number(tipoEspacio) === 4;
         const cacheKey = `${esCubiculo ? 'emp' : 'aula'}_${identificador}`;
@@ -272,7 +306,10 @@
         estadoEl.innerHTML = '';
         contactoEl.innerHTML = esCubiculo ? renderizarContactoProfesor(infoInicial) : '';
         bodyEl.innerHTML = '<div class="horario-loading">Consultando horario actualizado...</div>';
+        bodyEl.scrollTop = 0;
         overlayEl.classList.add('abierto');
+
+        requestAnimationFrame(sincronizarAlturaViewportHorario);
 
         try {
             let data;
@@ -343,6 +380,7 @@
             estadoEl.innerHTML = badgeHtml;
 
             bodyEl.innerHTML = renderizarCuadricula(data) + renderizarVistaMovil(data);
+            bodyEl.scrollTop = 0;
 
             bodyEl.querySelectorAll('.horario-dia-tab').forEach(btn => {
                 btn.addEventListener('click', () => {
@@ -353,6 +391,8 @@
                     bodyEl.querySelector(`.horario-dia-panel[data-panel-dia="${idx}"]`).classList.add('activo');
                 });
             });
+
+            requestAnimationFrame(sincronizarAlturaViewportHorario);
         } catch (err) {
             bodyEl.innerHTML = `<div class="horario-error">No se pudo cargar el horario: ${err.message}</div>`;
         }

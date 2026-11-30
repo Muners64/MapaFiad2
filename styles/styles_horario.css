@@ -1,6 +1,14 @@
 .horario-modal-overlay {
     position: fixed;
-    inset: 0;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    width: 100%;
+    height: 100vh;
+    height: 100dvh;
+    height: var(--horario-vvh, 100dvh);
+    box-sizing: border-box;
     background: rgba(15, 23, 42, 0.45);
     backdrop-filter: blur(4px);
     -webkit-backdrop-filter: blur(4px);
@@ -11,6 +19,7 @@
     padding: 16px;
     opacity: 0;
     pointer-events: none;
+    overflow: hidden;
     transition: opacity 0.2s ease;
     font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
 }
@@ -25,6 +34,8 @@
     width: 100%;
     max-width: 960px;
     max-height: 88vh;
+    max-height: calc(var(--horario-vvh, 100dvh) - 32px);
+    box-sizing: border-box;
     border: 1px solid #e0e0e0;
     border-radius: 16px;
     box-shadow: 0 8px 24px rgba(0, 0, 0, 0.16);
@@ -39,8 +50,11 @@
     transform: translateY(0);
 }
 
-/* Cabecera blanca limpia consistente con .config-popover-header */
+/* Cabecera blanca limpia siempre visible arriba */
 .horario-modal-header {
+    position: sticky;
+    top: 0;
+    z-index: 10;
     display: flex;
     align-items: flex-start;
     justify-content: space-between;
@@ -164,11 +178,11 @@ a.horario-contacto-item:hover {
 
 /* Botón X limpio sin círculo, igual que .config-close-btn */
 .horario-modal-cerrar {
-    background: transparent;
-    border: none;
-    color: #666666;
-    width: 32px;
-    height: 32px;
+    background: #f4f6f8;
+    border: 1px solid #e5e7eb;
+    color: #4b5563;
+    width: 34px;
+    height: 34px;
     border-radius: 8px;
     font-size: 24px;
     font-weight: 700;
@@ -182,7 +196,7 @@ a.horario-contacto-item:hover {
 }
 
 .horario-modal-cerrar:hover {
-    background: #f4f6f8;
+    background: #e5e7eb;
     color: #1a1a1a;
 }
 
@@ -282,18 +296,21 @@ a.horario-contacto-item:hover {
     display: none;
 }
 
-/* Diseño adaptado para celular */
+/* Diseño adaptado para celular (protegido contra barras dinámicas de Android/iOS) */
 @media (max-width: 768px) {
     .horario-modal-overlay {
-        padding: 0;
+        padding: calc(env(safe-area-inset-top, 0px) + 12px) 0 0 0;
         align-items: flex-end;
     }
 
     .horario-modal-card {
         max-width: 100%;
-        height: 92vh;
-        max-height: 92vh;
+        height: 86vh;
+        height: 86dvh;
+        height: calc(var(--horario-vvh, 100dvh) - env(safe-area-inset-top, 0px) - 16px);
+        max-height: calc(var(--horario-vvh, 100dvh) - env(safe-area-inset-top, 0px) - 16px);
         border-radius: 18px 18px 0 0;
+        border-bottom: none;
     }
 
     .horario-modal-header {
@@ -386,7 +403,7 @@ a.horario-contacto-item:hover {
         overflow-y: auto;
         overscroll-behavior: contain;
         -webkit-overflow-scrolling: touch;
-        padding-bottom: 20px;
+        padding-bottom: calc(env(safe-area-inset-bottom, 0px) + 20px);
     }
 
     .horario-dia-panel {

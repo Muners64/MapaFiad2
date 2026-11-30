@@ -213,12 +213,12 @@ n_comunidad = df_tareas['Participante'].nunique()
 n_visitantes = df_visitante['Participante'].nunique()
 
 # ==============================================================================
-# GRÁFICA 1: DURACIÓN POR TAREA — COMUNIDAD INTERNA SOLA (n=9)
+# GRÁFICA 1: DURACIÓN POR TAREA — COMUNIDAD INTERNA SOLA (n=9) — LÍNEA EN MEDIA
 # ==============================================================================
 fig, ax = plt.subplots(figsize=(10, 5.5))
 
 stats_tiempo = df_tareas.groupby('Tarea')['Tiempo_seg'].agg(
-    mediana='median',
+    media='mean',
     q1=lambda x: x.quantile(0.25),
     q3=lambda x: x.quantile(0.75)
 ).reindex(orden_tareas)
@@ -226,12 +226,11 @@ stats_tiempo = df_tareas.groupby('Tarea')['Tiempo_seg'].agg(
 for i, t in enumerate(orden_tareas):
     q1 = stats_tiempo.loc[t, 'q1']
     q3 = stats_tiempo.loc[t, 'q3']
-    med = stats_tiempo.loc[t, 'mediana']
+    med = stats_tiempo.loc[t, 'media']
     
     ax.plot([i, i], [q1, q3], color=COLOR_SUAVE, linewidth=14, alpha=0.75, solid_capstyle='butt', zorder=2)
     ax.hlines(med, i - 0.24, i + 0.24, color=COLOR_OSCURO, linewidth=2.5, zorder=4)
-    # Etiqueta pegada justo arriba del IQR (q3) para no alejarse por datos atípicos
-    ax.text(i, q3 + 1.8, f'{med:.1f}s', ha='center', va='bottom',
+    ax.text(i, max(q3, med) + 1.8, f'{med:.1f}s', ha='center', va='bottom',
             color=COLOR_OSCURO, fontweight='bold', fontsize=9.5, bbox=bbox_etiqueta, zorder=5)
 
 np.random.seed(10)
@@ -244,11 +243,12 @@ for i, t in enumerate(orden_tareas):
 ax.set_ylim(0, max(df_tareas['Tiempo_seg'].max() * 1.12, 10))
 ax.set_xticks(range(len(orden_tareas)))
 ax.set_xticklabels(orden_tareas, rotation=0, ha='center', fontsize=10, fontweight='bold', color=COLOR_OSCURO)
-ax.set_title(f'Tiempo por Tarea — Comunidad Interna (n={n_comunidad})', fontsize=13.5, fontweight='bold', pad=28, color=COLOR_OSCURO)
+ax.set_title('Tiempo por Tarea — Comunidad UABC', fontsize=13.5, fontweight='bold', pad=28, color=COLOR_OSCURO)
+ax.set_xlabel('Tareas', fontsize=11, fontweight='bold', color=COLOR_OSCURO)
 ax.set_ylabel('Segundos', fontsize=11, fontweight='bold', color=COLOR_OSCURO)
 
 leyenda_g1 = [
-    mlines.Line2D([], [], color=COLOR_OSCURO, linewidth=2.5, label='Mediana'),
+    mlines.Line2D([], [], color=COLOR_OSCURO, linewidth=2.5, label='Media'),
     mpatches.Patch(color=COLOR_SUAVE, label='50% central (IQR)'),
     mlines.Line2D([], [], color='white', marker='o', markerfacecolor=COLOR_OK, markersize=8, label='Participante')
 ]
@@ -261,7 +261,7 @@ plt.savefig('1_Tiempo_Comunidad.png', dpi=300)
 plt.close()
 
 # ==============================================================================
-# GRÁFICA 2: DISPERSIÓN VISITANTES (n=2) VS COMUNIDAD POR ORDEN DE EXPOSICIÓN
+# GRÁFICA 2: DISPERSIÓN VISITANTES (n=2) VS COMUNIDAD POR ORDEN DE EXPOSICIÓN (SIN NÚMEROS)
 # ==============================================================================
 fig, ax = plt.subplots(figsize=(10.5, 5.6))
 x = np.arange(len(orden_tareas))
@@ -276,29 +276,27 @@ for idx, t_vis in enumerate(orden_tareas):
         ax.scatter(np.repeat(idx, len(sub_com)) + jitter_com, sub_com,
                    color=COLOR_OK, s=55, alpha=0.88, edgecolors='white', linewidth=0.8, zorder=3)
 
-    # 2. Puntos naranjas de Visitantes (n=2) con texto más grande en NEGRO
+    # 2. Puntos naranjas de Visitantes (n=2) sin etiquetas numéricas
     sub_vis = df_visitante[df_visitante['Tarea'] == t_vis].sort_values('Tiempo_seg')
     vals = sub_vis['Tiempo_seg'].tolist()
     offsets_vis = [-0.15, 0.15] if len(vals) == 2 else [0.0]
-    y_lifts = [1.5, 4.2] if (len(vals) == 2 and abs(vals[1] - vals[0]) < 2.5) else [1.5, 1.5]
 
-    for offset, y_lift, val_t in zip(offsets_vis, y_lifts, vals):
+    for offset, val_t in zip(offsets_vis, vals):
         ax.scatter(idx + offset, val_t, color=COLOR_ALERTA, s=90,
                    edgecolors='white', linewidth=1.0, zorder=4)
-        ax.text(idx + offset, val_t + y_lift, f'{val_t:.1f}s', ha='center', va='bottom',
-                fontsize=9.5, fontweight='bold', color='#000000', bbox=bbox_etiqueta, zorder=5)
 
 max_y_g2 = max(df_visitante['Tiempo_seg'].max(), df_tareas['Tiempo_seg'].max()) * 1.15
 ax.set_ylim(0, max_y_g2)
 ax.set_xticks(x)
 ax.set_xticklabels(orden_tareas, rotation=0, ha='center', fontsize=10, fontweight='bold', color=COLOR_OSCURO)
-ax.set_title(f'Tiempo Visitantes (n={n_visitantes}) vs. Comunidad por Equivalencia de Exposición (n={n_comunidad})',
+ax.set_title('Tiempo Visitantes Externos vs. Comunidad UABC',
              fontsize=12.5, fontweight='bold', pad=28, color=COLOR_OSCURO)
+ax.set_xlabel('Tareas', fontsize=11, fontweight='bold', color=COLOR_OSCURO)
 ax.set_ylabel('Segundos', fontsize=11, fontweight='bold', color=COLOR_OSCURO)
 
 leyenda_g2 = [
-    mlines.Line2D([], [], color='white', marker='o', markerfacecolor=COLOR_ALERTA, markersize=9.5, label=f'Visitantes (n={n_visitantes})'),
-    mlines.Line2D([], [], color='white', marker='o', markerfacecolor=COLOR_OK, markersize=8, label=f'Comunidad Interna (n={n_comunidad})')
+    mlines.Line2D([], [], color='white', marker='o', markerfacecolor=COLOR_ALERTA, markersize=9.5, label=f'Visitantes Externos'),
+    mlines.Line2D([], [], color='white', marker='o', markerfacecolor=COLOR_OK, markersize=8, label=f'Comunidad UABC')
 ]
 ax.legend(handles=leyenda_g2, loc='upper center', bbox_to_anchor=(0.5, 1.09), ncol=2, frameon=False, fontsize=9.5)
 
@@ -345,6 +343,7 @@ ax.set_yticks(range(1, 8))
 ax.set_xticks(x_seq)
 ax.set_xticklabels(orden_tareas, rotation=0, ha='center', fontsize=10, fontweight='bold', color=COLOR_OSCURO)
 ax.set_title('Facilidad Percibida SEQ', fontsize=13, fontweight='bold', pad=28, color=COLOR_OSCURO)
+ax.set_xlabel('Tareas', fontsize=11, fontweight='bold', color=COLOR_OSCURO)
 ax.set_ylabel('Puntaje SEQ', fontsize=11, fontweight='bold', color=COLOR_OSCURO)
 
 leyenda_seq_dual = [
@@ -360,7 +359,6 @@ ax.xaxis.grid(False)
 plt.tight_layout()
 plt.savefig('3_SEQ_Unificado_Comunidad.png', dpi=300)
 plt.close()
-
 # ==============================================================================
 # GRÁFICA 4: PUNTAJE SUS GLOBAL (N=11 hoy / N=12 con P12)
 # ==============================================================================
@@ -376,9 +374,10 @@ bars = ax.bar(range(n_sus), df_sus['SUS_Score'], color=COLOR_OK, width=0.55, zor
 ax.set_ylim(0, 112)
 ax.set_yticks(range(0, 101, 20))
 ax.axhline(68, color=COLOR_META, linestyle='--', linewidth=1.5, zorder=4)
-ax.axhline(promedio_sus, color=COLOR_OSCURO, linestyle='-', linewidth=2.0, zorder=4)
+ax.axhline(promedio_sus, color=COLOR_OSCURO, linestyle='--', linewidth=2.0, zorder=4)
 
 ax.set_title('SUS', fontsize=13.5, fontweight='bold', pad=28, color=COLOR_OSCURO)
+ax.set_xlabel('Participantes', fontsize=11, fontweight='bold', color=COLOR_OSCURO)
 ax.set_ylabel('Puntaje (0–100)', fontsize=11, fontweight='bold', color=COLOR_OSCURO)
 ax.set_xticks(range(n_sus))
 ax.set_xticklabels([f"{p}\n({perf})" for p, perf in zip(df_sus['Participante'], df_sus['Perfil'])], fontsize=9.5)
@@ -391,7 +390,7 @@ for bar in bars:
 leyenda_g4 = [
     mpatches.Patch(color=COLOR_OK, label='Puntaje SUS'),
     mlines.Line2D([], [], color=COLOR_META, linestyle='--', linewidth=1.5, label='Estándar (68.0)'),
-    mlines.Line2D([], [], color=COLOR_OSCURO, linestyle='-', linewidth=2.0, label=f'Promedio ({promedio_sus:.1f})')
+    mlines.Line2D([], [], color=COLOR_OSCURO, linestyle='--', linewidth=2.0, label=f'Promedio ({promedio_sus:.1f})')
 ]
 ax.legend(handles=leyenda_g4, loc='upper center', bbox_to_anchor=(0.5, 1.09), ncol=3, frameon=False, fontsize=9)
 
@@ -475,7 +474,8 @@ ax.set_ylim(0, max_y_inc)
 ax.set_yticks(range(0, int(max_y_inc) + 1))
 ax.set_xticks(x_inc)
 ax.set_xticklabels(orden_tareas, rotation=0, ha='center', fontsize=10, fontweight='bold', color=COLOR_OSCURO)
-ax.set_title(f'Errores y ayudas por tarea', fontsize=13.5, fontweight='bold', pad=28, color=COLOR_OSCURO)
+ax.set_title('Errores y ayudas por tarea', fontsize=13.5, fontweight='bold', pad=28, color=COLOR_OSCURO)
+ax.set_xlabel('Tareas', fontsize=11, fontweight='bold', color=COLOR_OSCURO)
 ax.set_ylabel('Cantidad', fontsize=11, fontweight='bold', color=COLOR_OSCURO)
 
 leyenda_g5 = [
